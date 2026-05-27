@@ -1,0 +1,36 @@
+[
+    {
+        "id": 1,
+        "celular" : "123456789",
+        "nombre" : "Jonatan omar vitale",
+        "email" : "jonatan.vitale@example.com",
+        "puesto" : "Desarrollador web",
+        "foto" : "/data/img/yo.png"
+
+    },
+    {
+        "id": 2,
+        "celular" : "987654321",
+        "nombre" : "Lourdes Yamamoto",
+        "email" : "lourdes.yamamoto@example.com",
+        "puesto" : "Dueña de tienda",
+        "foto" : "/data/img/luly.png"
+    },
+    {
+        "id": 3,
+        "celular" : "555555555",
+        "nombre" : "ElProfe",
+        "email" : "elprofe@example.com",
+        "puesto" : "Profesor",
+        "foto" : "/data/img/elProfe.png"
+    },
+    {
+        "id": 4,
+        "celular" : "111111111",
+        "nombre" : "LaProfe",
+        "email" : "laprofe@example.com",
+        "puesto" : "Profesora", 
+        "foto" : "/data/img/laProfe.png"
+    }
+
+]

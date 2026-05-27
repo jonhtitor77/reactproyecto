@@ -1,0 +1,26 @@
+.header{
+    background-color: black;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    
+}
+.Titulo {
+    color: white;
+}
+.nav {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+.nav a {
+    color: white;           /* Para que contraste con el fondo negro */
+    text-decoration: none;   /* Le saca el subrayado feo por defecto */
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: orangered;       /* Cambia de color cuando pasás el mouse */
+}

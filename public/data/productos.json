@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "nombre": "Campera",
+    "precio": 15000,
+    "stock": 10,
+    "imagen": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",
+    "detalle": {
+      "descripcion": "Campera abrigada ideal para el invierno, corte recto y cómodo.",
+      "tipoTela": "Poliéster con relleno de guata",
+      "confeccion": "Cierre metálico, bolsillos laterales con cierre",
+      "talles": ["S", "M", "L", "XL", "XXL"]
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Camisa",
+    "precio": 5000,
+    "stock": 20,
+    "imagen": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500",
+    "detalle": {
+      "descripcion": "Camisa de corte recto, ideal para el uso diario.",
+      "tipoTela": "100% algodón",
+      "confeccion": "Costura reforzada, cuello redondo",
+      "talles": ["XS", "S", "M", "L", "XL"]
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "Pantalon",
+    "precio": 10000,
+    "stock": 8,
+    "imagen": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "detalle": {
+      "descripcion": "Pantalón cómodo de corte moderno, apto para distintas ocasiones.",
+      "tipoTela": "Gabardina elastizada",
+      "confeccion": "Cierre metálico, bolsillos laterales y traseros",
+      "talles": ["S", "M", "L", "XL"]
+    }
+  }
+]
